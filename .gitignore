@@ -1,0 +1,13 @@
+nano .gitignore
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+*.csvvenv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pyc
+*.csv
+
