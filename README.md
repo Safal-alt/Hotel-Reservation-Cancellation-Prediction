@@ -85,31 +85,6 @@ Market segment category 1 is more common in Class 1 than in Class 0, suggesting 
 
 The remaining feature distributions and observations are available in [DataVisualization.ipynb](DataVisualization.ipynb).
 
-### Class Distribution
-
-![Class Distribution](figures/class_distribution.png)
-
-The dataset contains 60.80% Class 0 observations and 39.20% Class 1 observations. Class weighting was investigated to address this imbalance.
-
-### Lead Time
-
-![Lead Time Distribution](figures/lead_time_distribution.png)
-
-Lead time showed a noticeable difference between the two classes. A Logistic Regression model using only lead time achieved a validation ROC-AUC of 0.7348.
-
-### Market Segment
-
-![Market Segment](figures/market_segment_type_distribution.png)
-
-Market segment category 1 was more common in Class 1 than in Class 0, suggesting that market segment contains useful predictive information.
-
-### Feature Importance
-
-![Feature Importance](figures/feature_importance.png)
-
-Lead time, average room price, and the number of special requests were among the most important features according to the Random Forest model.
-
-
 ## Problem Formulation
 
 The problem is a binary classification task.
