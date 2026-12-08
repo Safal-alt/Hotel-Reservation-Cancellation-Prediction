@@ -13,9 +13,6 @@ Weighted Random Forest achieved the best validation ROC-AUC of 0.8693 compared t
 
 ### Data
 
-
-### Data
-
 The dataset was obtained from the [Kaggle Reservation Cancellation Competition](https://www.kaggle.com/competitions/playground-series-s3e7). The data is provided in CSV format.
 
 - Labeled observations: 42,100
@@ -42,9 +39,6 @@ The labeled dataset was divided using stratified sampling with a random seed of 
 
 A detailed feature summary is available in [DataCleaning.ipynb](DataCleaning.ipynb).
 
-The labeled dataset was divided into 70% training, 15% validation, and 15% testing using stratified sampling.
-
-
 ### Data Cleaning and Preprocessing
 
 No missing values, duplicate IDs, or common unknown value codes were found. The `id` column was removed from the predictors because it only identifies individual reservations.
@@ -60,9 +54,6 @@ Numerical features were standardized to bring them to a similar scale. Categoric
 After preprocessing, the number of features increased from 17 to 44. Preprocessing was fitted only on the training subset to prevent data leakage.
 
 Further details are available in [DataCleaning.ipynb](DataCleaning.ipynb).
-
-## Data Visualization
-
 
 ## Data Visualization
 
