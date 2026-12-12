@@ -94,6 +94,11 @@ The problem is a binary classification task.
 - Primary evaluation metric: ROC-AUC, the metric used by the Kaggle competition.
 
 Accuracy, precision, recall, and F1-score were also used to evaluate model performance.
+Target Variable
+The target variable, booking_status, represents whether a hotel reservation was canceled:
+- 0: Reservation not canceled.
+- 1: Reservation canceled.
+This makes our problem a binary classification task.
 
 ## Models
 
